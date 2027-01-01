@@ -9,7 +9,7 @@ use PDL::Core ();
 use PDL::Lite ();
 use PDL::Types ();
 
-our $VERSION   = '0.016';
+our $VERSION   = '0.017';
 our @EXPORT_OK = qw(rgguf wgguf gguf_header);
 
 # GGUF v3 constants
